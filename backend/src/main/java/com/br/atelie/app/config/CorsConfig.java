@@ -1,4 +1,4 @@
-package app.atelie.com.br.atelie.config;
+package com.br.atelie.app.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

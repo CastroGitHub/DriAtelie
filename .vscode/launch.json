@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AtelieApplication<atelie>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "app.atelie.com.br.atelie.AtelieApplication",
+            "projectName": "atelie",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

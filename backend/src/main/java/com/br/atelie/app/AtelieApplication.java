@@ -1,4 +1,4 @@
-package app.atelie.com.br.atelie;
+package com.br.atelie.app;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
