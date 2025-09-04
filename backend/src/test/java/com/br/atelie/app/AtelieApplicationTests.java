@@ -1,4 +1,4 @@
-package app.atelie.com.br.atelie;
+package com.br.atelie.app;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

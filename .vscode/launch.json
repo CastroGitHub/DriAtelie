@@ -9,6 +9,16 @@
             "projectName": "atelie",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-AtelieApplication<atelie>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.br.atelie.app.AtelieApplication",
+            "projectName": "atelie",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
         }
     ]
 }
